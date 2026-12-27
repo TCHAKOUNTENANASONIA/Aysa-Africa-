@@ -1,0 +1,100 @@
+<main class="flex-1 py-10 sm:py-14 bg-surface-cream">
+      <div class="max-w-[1200px] mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start">
+
+        <!-- FORMULAIRE -->
+        <div class="col-span-full lg:col-span-7 min-w-0 bg-surface-white rounded-lg border border-earth-brown/20 p-4 sm:p-6 lg:p-8 flex flex-col gap-6">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-forest-green">Nous contacter</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-anthracite mt-1">Partenariats institutionnels, ambassades, médias ou candidatures aux programmes.</p>
+          </div>
+
+          
+
+          <div id="form-success" [class.hidden]="!envoye()" role="status" class="rounded-DEFAULT bg-surface-mint border border-forest-green/30 p-4 flex items-start sm:items-center gap-3 text-forest-green">
+            <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+            <span class="font-body text-body-sm">Votre message a bien été envoyé à l'équipe d'AYSA AFRICA.</span>
+          </div>
+
+          <div [class.hidden]="!champsManquants()" role="alert" class="rounded-DEFAULT bg-surface-cream border border-earth-brown/30 p-4 text-body-sm text-anthracite">
+            Le nom et le message sont obligatoires.
+          </div>
+
+          <div [class.hidden]="!envoiErreur()" role="alert" class="rounded-DEFAULT bg-surface-cream border border-error/30 p-4 text-body-sm text-error">
+            Le message n'a pas pu être envoyé. Réessayez plus tard ou écrivez à aysaafrica@gmail.com.
+          </div>
+
+          <div [class.hidden]="!envoiEnCours()" role="status" aria-live="polite" class="rounded-DEFAULT bg-surface-cream p-4 text-body-sm text-anthracite">
+            Envoi en cours...
+          </div>
+
+          <form id="contact-form" (submit)="envoyer($event)" class="flex flex-col gap-5" novalidate>
+            <div class="hidden" aria-hidden="true">
+              <label for="contact-botcheck">Leave this field empty</label>
+              <input id="contact-botcheck" name="botcheck" type="checkbox" tabindex="-1" autocomplete="off">
+            </div>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-forest-green">Nom complet</span>
+              <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Ex. Aminata Ngono" class="w-full min-w-0 rounded-DEFAULT border border-earth-brown/30 px-4 py-3 text-body-md text-anthracite focus:border-forest-green focus:ring-2 focus:ring-forest-green/20">
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-forest-green">Adresse e-mail</span>
+              <input id="f-email" name="email" type="email" autocomplete="email" required [class.border-error]="erreur()" placeholder="nom&#64;organisation.org" class="w-full min-w-0 rounded-DEFAULT border border-earth-brown/30 px-4 py-3 text-body-md text-anthracite focus:border-forest-green focus:ring-2 focus:ring-forest-green/20">
+              <span id="f-email-error" [class.hidden]="!erreur()" class="font-body text-body-sm text-error" role="alert">Veuillez saisir une adresse e-mail valide.</span>
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-forest-green">Organisation / Ambassade</span>
+              <input id="f-org" name="organization" type="text" autocomplete="organization" placeholder="Ex. Commune de Yaoundé IV" class="w-full min-w-0 rounded-DEFAULT border border-earth-brown/30 px-4 py-3 text-body-md text-anthracite focus:border-forest-green focus:ring-2 focus:ring-forest-green/20">
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-forest-green">Message</span>
+              <textarea id="f-msg" name="message" rows="5" required placeholder="Précisez l'objet de votre prise de contact..." class="w-full min-w-0 rounded-DEFAULT border border-earth-brown/30 px-4 py-3 text-body-md text-anthracite focus:border-forest-green focus:ring-2 focus:ring-forest-green/20"></textarea>
+            </label>
+
+            <button type="submit" [disabled]="envoiEnCours()" [attr.aria-busy]="envoiEnCours()" class="w-full sm:w-auto self-start inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-sun-gold text-on-sun-gold font-label text-label-lg hover:bg-sun-gold/90 disabled:cursor-not-allowed disabled:opacity-60">
+              <span>Envoyer le message</span>
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">send</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- COORDONNÉES + CARTE -->
+        <aside class="col-span-full lg:col-span-5 min-w-0 flex flex-col gap-6">
+          <div class="bg-surface-white rounded-lg border border-earth-brown/20 p-4 sm:p-6 flex flex-col gap-4">
+            <span class="px-3 py-1 rounded-full bg-surface-mint text-forest-green font-label text-label-sm self-start">Coordonnées officielles</span>
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-forest-green">Siège à Yaoundé</h2>
+            <ul class="flex flex-col gap-3 text-body-md text-anthracite">
+              <li class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-forest-green mt-0.5" aria-hidden="true">location_on</span>
+                <span>Bastos, Yaoundé, Cameroun</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-forest-green mt-0.5" aria-hidden="true">call</span>
+                <span>+237 653 772 125 / +237 695 905 546</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-forest-green mt-0.5" aria-hidden="true">mail</span>
+                <span class="min-w-0 break-all">aysaafrica@gmail.com</span>
+              </li>
+            </ul>
+            <div class="flex flex-wrap gap-3 pt-2">
+              <a href="https://www.linkedin.com/company/aysa-africa/" class="px-4 py-2 rounded-full bg-surface-mint text-forest-green font-label text-label-sm">LinkedIn </a>
+              <a href="https://www.facebook.com/aysaafrica" class="px-4 py-2 rounded-full bg-surface-mint text-forest-green font-label text-label-sm">Facebook </a>
+            </div>
+          </div>
+
+          <div class="h-56 sm:h-72 lg:h-64 overflow-hidden rounded-lg border border-forest-green/25">
+            <iframe
+              title="Carte de Bastos, Yaoundé"
+              src="https://www.google.com/maps?q=Bastos%2C+Yaound%C3%A9%2C+Cameroon&output=embed"
+              class="h-full w-full border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </aside>
+
+      </div>
+    </main>

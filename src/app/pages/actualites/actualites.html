@@ -1,0 +1,74 @@
+<main class="flex-1">
+      <!-- VUE 1 : LISTE DES ACTUALITÉS -->
+      @if (!article()) {
+<section id="view-list" class="py-14">
+        <div class="max-w-[1200px] mx-auto px-6 flex flex-col gap-10">
+          <div>
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-forest-green">Actualités d&#39;AYSA AFRICA</h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-anthracite mt-2">Suivez nos cohortes, compétitions et rencontres institutionnelles à Yaoundé.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 items-stretch">
+            <article class="bg-surface-white rounded-md border border-earth-brown/20 overflow-hidden flex flex-col">
+              <img src="equipe.jpg" alt="Lancement de Map4Change" class="w-full h-48 object-cover">
+              <div class="p-6 flex flex-col justify-between gap-4 flex-1">
+                <div class="flex flex-col gap-2">
+                  <span class="font-label text-label-sm text-earth-brown">1er août – 12 sept. 2026 · 4 villes</span>
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-forest-green">Map4Change 2026 : 70 jeunes leaders et 13 équipes déployées</h2>
+                  <p class="text-body-sm text-anthracite">Lancé à la FES Bastos (160+ participants), le programme a couvert Yaoundé, Bamenda, Buea et Douala avant la remise des notes de politique le 12 septembre.</p>
+                </div>
+                <button type="button" (click)="article.set(true)" class="self-start inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-sun-gold text-on-sun-gold font-label text-label-sm">
+                  Lire l&#39;article →
+                </button>
+              </div>
+            </article>
+
+            <article class="bg-surface-white rounded-md border border-earth-brown/20 overflow-hidden flex flex-col">
+              <img src="equipe.jpg" alt="Aysa Talk" class="w-full h-48 object-cover">
+              <div class="p-6 flex flex-col justify-between gap-4 flex-1">
+                <div class="flex flex-col gap-2">
+                  <span class="font-label text-label-sm text-earth-brown">5 décembre 2026 · Yaoundé</span>
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-forest-green">Aysa Talk : 15 finalistes sur 60 candidats</h2>
+                  <p class="text-body-sm text-anthracite">Les 15 finalistes retenus parmi 60 participants se préparent à défendre leur vision du développement durable pour désigner 3 gagnants.</p>
+                </div>
+                <button type="button" (click)="article.set(true)" class="self-start inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-forest-green text-forest-green font-label text-label-sm">
+                  Lire l&#39;article →
+                </button>
+              </div>
+            </article>
+
+            <article class="bg-surface-white rounded-md border border-earth-brown/20 overflow-hidden flex flex-col">
+              <img src="equipe.jpg" alt="Sommet diplomatie" class="w-full h-48 object-cover">
+              <div class="p-6 flex flex-col justify-between gap-4 flex-1">
+                <div class="flex flex-col gap-2">
+                  <span class="font-label text-label-sm text-earth-brown">2026 · Cameroun</span>
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-forest-green">Sommet national de la diplomatie : préparatifs</h2>
+                  <p class="text-body-sm text-anthracite">Rassembler jeunes leaders, banques, entreprises et ambassades autour de la diplomatie économique.</p>
+                </div>
+                <button type="button" (click)="article.set(true)" class="self-start inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-forest-green text-forest-green font-label text-label-sm">
+                  Lire l&#39;article →
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+} @else {
+<article id="view-article" class=" py-14">
+        <div class="max-w-3xl mx-auto px-6 flex flex-col gap-6">
+          <button type="button" (click)="article.set(false)" class="self-start inline-flex items-center gap-2 font-label text-label-lg text-forest-green hover:underline">
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>
+            Retour aux actualités
+          </button>
+          <span class="px-3 py-1 rounded-full bg-sun-gold text-on-sun-gold font-label text-label-sm self-start">1er août – 12 sept. 2026 · Yaoundé, Bamenda, Buea &amp; Douala</span>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-forest-green">Clôture de Map4Change 2026 : 70 jeunes leaders forment 13 équipes de terrain</h1>
+          <img src="equipe.jpg" alt="Cohorte Map4Change" class="w-full h-80 object-cover rounded-lg border border-earth-brown/20">
+          <div class="flex flex-col gap-4 text-body-lg text-anthracite">
+            <p>Lancé le 1er août 2026 à la Friedrich-Ebert-Stiftung (FES) à Bastos, Yaoundé devant plus de 160 participants, le programme MAP4CHANGE a réuni 70 jeunes leaders âgés de 17 à 35 ans.</p>
+            <p>Formés à travers cinq modules (innovation sociale, IA &amp; gouvernance locale, cartographie spatiale, leadership serviteur et intégrité des données), les participants ont formé 13 équipes de terrain déployées à Yaoundé, Bamenda, Buea et Douala.</p>
+            <p>Lors de la cérémonie de clôture du 12 septembre 2026 à Yaoundé (300+ participants cumulés), les résultats ont été présentés sous forme de notes de politique (policy briefs) soumises aux autorités locales, avec le soutien de la Mairie de Yaoundé VI, de la Banque mondiale, du MINJEC et de la FES.</p>
+          </div>
+        </div>
+      </article>
+}
+    </main>

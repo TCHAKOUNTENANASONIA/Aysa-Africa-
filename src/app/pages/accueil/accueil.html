@@ -1,0 +1,351 @@
+<main class="flex-1">
+
+      <!-- 1. HERO -->
+      <section class="relative bg-surface-cream overflow-hidden pt-16 pb-20">
+        <div class="max-w-[1200px] mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
+          <div class="col-span-full md:col-span-7 flex flex-col gap-6">
+            <span data-design-text-token="label-sm" class="inline-flex items-center gap-2 self-start px-3.5 py-1.5 rounded-full bg-surface-mint text-forest-green font-label text-label-sm border border-forest-green/20">
+              <span class="px-2 py-0.5 rounded-full bg-sun-gold text-on-sun-gold font-mono text-label-sm">01</span>
+               Jeunesse & Développement Durable
+            </span>
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-forest-green text-balance">
+              La jeunesse africaine au cœur de la gouvernance, de la diplomatie et de l'IA
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-anthracite max-w-prose text-pretty">
+              AYSA AFRICA mobilise et forme une nouvelle génération de leaders camerounais capables de transformer les données locales, le dialogue diplomatique et les technologies émergentes en progrès durable.
+            </p>
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a routerLink="/programmes" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full border-2 border-sun-gold bg-sun-gold text-on-sun-gold font-label text-label-lg hover:bg-sun-gold/90 transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Découvrir nos programmes</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a routerLink="/contact" data-component-id="button-outline" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full border-2 border-forest-green text-forest-green bg-surface-white font-label text-label-lg hover:bg-surface-mint transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Nous contacter</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-span-full md:col-span-5">
+            <div class="relative rounded-lg overflow-hidden border-2 border-earth-brown/20 shadow-md bg-surface-white">
+              <img src="equipe.jpg" alt="Jeunes lauréats d'AYSA AFRICA avec leurs certificats devant la bannière de l'organisation à Yaoundé" class="w-full h-[380px] object-cover">
+              <div class="p-4 bg-surface-white border-t border-earth-brown/15 flex items-center justify-between gap-3">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-anthracite">Cohorte Aysa Talk · Yaoundé</span>
+                <span data-design-text-token="label-sm" class="px-2.5 py-1 rounded-full bg-sun-gold text-on-sun-gold font-label text-label-sm">2026</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Séparateur courbe feuille/soleil -->
+        <svg class="w-full h-10 text-surface-white block mt-10" viewBox="0 0 1440 48" preserveAspectRatio="none" aria-hidden="true">
+          <path fill="currentColor" d="M0,48 L0,16 Q360,48 720,16 T1440,16 L1440,48 Z"></path>
+        </svg>
+      </section>
+
+      <!-- 2. BANDE DE PHOTOS QUI DÉFILE (MARQUEE) -->
+      <section aria-label="Galerie d'événements AYSA AFRICA" class="bg-surface-white py-10 overflow-hidden">
+        <div class="max-w-[1200px] mx-auto px-6 mb-4 flex items-center justify-between gap-4">
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded-full bg-sun-gold text-on-sun-gold font-mono text-label-sm">02</span>
+            <span class="material-symbols-outlined text-brand-green" aria-hidden="true">photo_library</span>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-forest-green">Nos jeunes leaders sur le terrain</h2>
+          </div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-mint border border-forest-green/20">
+            
+            
+          </div>
+        </div>
+
+        <div class="marquee-wrapper overflow-hidden py-2">
+          <div class="marquee-track gap-4 px-4">
+            <!-- 8 cartes (photo n°3 dupliquée en placeholders) + duplication pour boucle infinie -->
+            <figure class="group relative w-64 h-44 rounded-md overflow-hidden border border-earth-brown/15 shrink-0">
+              <img src="certificat.jpeg" alt="Remise de certificats Map4Change" class="w-full h-full object-cover">
+              <figcaption class="absolute inset-x-0 bottom-0 bg-forest-green/90 text-on-forest-green px-3 py-2 opacity-0 group-hover:opacity-100 transition-opacity duration-state-change">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm block">1 · Lancement Map4Change · 1er août 2026</span>
+              </figcaption>
+            </figure>            <figure class="group relative w-64 h-44 rounded-md overflow-hidden border border-earth-brown/15 shrink-0">
+              <img src="terrain.jpeg" alt="Lauréats AYSA AFRICA Yaoundé" class="w-full h-full object-cover">
+              <figcaption class="absolute inset-x-0 bottom-0 bg-forest-green/90 text-on-forest-green px-3 py-2 opacity-0 group-hover:opacity-100 transition-opacity duration-state-change">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm block">2 · Descente terrain · Août 2026</span>
+              </figcaption>
+            </figure>
+            <figure class="group relative w-64 h-44 rounded-md overflow-hidden border border-earth-brown/15 shrink-0">
+              <img src="cloture.jpeg" alt="Atelier données territoriales" class="w-full h-full object-cover">
+              <figcaption class="absolute inset-x-0 bottom-0 bg-forest-green/90 text-on-forest-green px-3 py-2 opacity-0 group-hover:opacity-100 transition-opacity duration-state-change">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm block">3 · Atelier Gouvernance · Septembre 2026</span>
+              </figcaption>
+            </figure>
+            <figure class="group relative w-64 h-44 rounded-md overflow-hidden border border-earth-brown/15 shrink-0">
+              <img src="demiFinale.jpeg" alt="Sélection Aysa Talk" class="w-full h-full object-cover">
+              <figcaption class="absolute inset-x-0 bottom-0 bg-forest-green/90 text-on-forest-green px-3 py-2 opacity-0 group-hover:opacity-100 transition-opacity duration-state-change">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm block">4 · Demi-finale Aysa Talk · 2026</span>
+              </figcaption>
+            </figure>
+            <figure class="group relative w-64 h-44 rounded-md overflow-hidden border border-earth-brown/15 shrink-0">
+              <img src="conf.jpeg" alt="Conférence Entrepreneuriat" class="w-full h-full object-cover">
+              <figcaption class="absolute inset-x-0 bottom-0 bg-forest-green/90 text-on-forest-green px-3 py-2 opacity-0 group-hover:opacity-100 transition-opacity duration-state-change">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm block">5 · Conférence Business Planning · 2026</span>
+              </figcaption>
+            </figure>
+            <figure class="group relative w-64 h-44 rounded-md overflow-hidden border border-earth-brown/15 shrink-0">
+              <img src="echange.jpeg" alt="Forum Jeunesse et Diplomatie" class="w-full h-full object-cover">
+              <figcaption class="absolute inset-x-0 bottom-0 bg-forest-green/90 text-on-forest-green px-3 py-2 opacity-0 group-hover:opacity-100 transition-opacity duration-state-change">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm block">6 · Dialogue Diplomatique </span>
+              </figcaption>
+            </figure>
+            <figure class="group relative w-64 h-44 rounded-md overflow-hidden border border-earth-brown/15 shrink-0">
+              <img src="cloture.jpeg" alt="Lauréats Yaoundé" class="w-full h-full object-cover">
+              <figcaption class="absolute inset-x-0 bottom-0 bg-forest-green/90 text-on-forest-green px-3 py-2 opacity-0 group-hover:opacity-100 transition-opacity duration-state-change">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm block">7 · Clôture Cohorte 1 · 2026</span>
+              </figcaption>
+            </figure>
+            <figure class="group relative w-64 h-44 rounded-md overflow-hidden border border-earth-brown/15 shrink-0">
+              <img src="az.jpeg" alt="Rencontre Partenaires" class="w-full h-full object-cover">
+              <figcaption class="absolute inset-x-0 bottom-0 bg-forest-green/90 text-on-forest-green px-3 py-2 opacity-0 group-hover:opacity-100 transition-opacity duration-state-change">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm block">8 · Rencontre Institutionnelle · 2026</span>
+              </figcaption>
+            </figure>
+
+            <!-- Duplication pour boucle infinie sans à-coup -->
+            <figure class="marquee-duplicate group relative w-64 h-44 rounded-md overflow-hidden border border-earth-brown/15 shrink-0" aria-hidden="true">
+              <img src="equipe.jpg" alt class="w-full h-full object-cover">
+            </figure>
+            <figure class="marquee-duplicate group relative w-64 h-44 rounded-md overflow-hidden border border-earth-brown/15 shrink-0" aria-hidden="true">
+              <img src="equipe.jpg" alt class="w-full h-full object-cover">
+            </figure>
+            <figure class="marquee-duplicate group relative w-64 h-44 rounded-md overflow-hidden border border-earth-brown/15 shrink-0" aria-hidden="true">
+              <img src="equipe.jpg" alt class="w-full h-full object-cover">
+            </figure>
+            <figure class="marquee-duplicate group relative w-64 h-44 rounded-md overflow-hidden border border-earth-brown/15 shrink-0" aria-hidden="true">
+              <img src="equipe.jpg" alt class="w-full h-full object-cover">
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. BANDEAU DE CHIFFRES CLÉS -->
+      <section class="bg-forest-green text-on-forest-green py-12">
+        <div class="max-w-[1200px] mx-auto px-6 flex flex-col gap-6">
+          <div class="flex items-center justify-center gap-2">
+            <span class="px-2.5 py-0.5 rounded-full bg-sun-gold text-on-sun-gold font-mono text-label-sm">03</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-forest-green uppercase">Chiffres clés de l&#39;organisation</span>
+          </div>
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div class="flex flex-col items-center gap-1">
+              <span data-design-text-token="mono-metric" class="font-mono text-mono-metric text-sun-gold tabular-nums">70</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-forest-green">1. Jeunes leaders formés (Map4Change 2026)</span>
+            </div>
+            <div class="flex flex-col items-center gap-1">
+              <span data-design-text-token="mono-metric" class="font-mono text-mono-metric text-sun-gold tabular-nums">13</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-forest-green">2. Équipes terrain · 4 villes (Yaoundé, Bamenda, Buea, Douala)</span>
+            </div>
+            <div class="flex flex-col items-center gap-1">
+              <span data-design-text-token="mono-metric" class="font-mono text-mono-metric text-sun-gold tabular-nums">15</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-forest-green">3. Finalistes Aysa Talk (60 candidats · 3 gagnants)</span>
+            </div>
+            <div class="flex flex-col items-center gap-1">
+              <span data-design-text-token="mono-metric" class="font-mono text-mono-metric text-sun-gold tabular-nums">300+</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-forest-green">4. Participants aux cérémonies (6 pays africains)</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. PRÉSENTATION, VISION & MISSION -->
+      <section class="bg-surface-white py-16">
+        <div class="max-w-[1200px] mx-auto px-6 flex flex-col gap-10">
+          <div class="max-w-3xl mx-auto text-center flex flex-col items-center gap-4">
+            <span class="px-3 py-1 rounded-full bg-sun-gold text-on-sun-gold font-mono text-label-sm">04 · Identité, Vision &amp; Mission</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-forest-green">Qui est AYSA AFRICA ?</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-anthracite text-pretty">
+              Basée à Yaoundé et en cours d'implantation dans 6 pays africains, AYSA AFRICA (African Youth for Sustainable Advancement) est une organisation dirigée par des jeunes, engagée pour la gouvernance inclusive, la coopération internationale, la durabilité environnementale et l&#39;innovation technologique.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 items-stretch">
+            <article class="bg-surface-cream rounded-md border border-earth-brown/20 p-6 flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span class="w-11 h-11 rounded-full bg-surface-mint text-forest-green flex items-center justify-center">
+                  <span class="material-symbols-outlined" aria-hidden="true">visibility</span>
+                </span>
+                <span class="font-mono text-label-sm text-earth-brown font-semibold">4.1</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-forest-green">Notre Vision</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-anthracite">Une Afrique inclusive, durable et prospère où les jeunes et les communautés façonnent activement la gouvernance et portent des solutions innovantes aux défis de développement.</p>
+            </article>
+
+            <article class="bg-surface-cream rounded-md border border-earth-brown/20 p-6 flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span class="w-11 h-11 rounded-full bg-surface-mint text-forest-green flex items-center justify-center">
+                  <span class="material-symbols-outlined" aria-hidden="true">flag</span>
+                </span>
+                <span class="font-mono text-label-sm text-earth-brown font-semibold">4.2</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-forest-green">Notre Mission</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-anthracite">Donner aux jeunes et aux communautés les moyens de participer à la gouvernance, renforcer la coopération internationale, promouvoir la durabilité environnementale et mobiliser la technologie pour un développement inclusif et porté localement.</p>
+            </article>
+
+            <article class="bg-surface-cream rounded-md border border-earth-brown/20 p-6 flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span class="w-11 h-11 rounded-full bg-surface-mint text-forest-green flex items-center justify-center">
+                  <span class="material-symbols-outlined" aria-hidden="true">verified</span>
+                </span>
+                <span class="font-mono text-label-sm text-earth-brown font-semibold">4.3</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-forest-green">Nos 7 Valeurs</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-anthracite">Intégrité, Inclusivité, Innovation, Collaboration, Excellence, Durabilité et Leadership des jeunes.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. APERÇU DES 4 PROGRAMMES -->
+      <section id="programmes" class="bg-surface-cream py-16">
+        <div class="max-w-[1200px] mx-auto px-6 flex flex-col gap-8">
+          <div class="flex items-end justify-between gap-6">
+            <div class="flex flex-col gap-2">
+              <span class="self-start px-3 py-1 rounded-full bg-sun-gold text-on-sun-gold font-mono text-label-sm">05 · Programmes phares</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-forest-green">Nos 4 programmes d&#39;action</h2>
+            </div>
+            <a routerLink="/programmes" data-design-text-token="label-lg" class="font-label text-label-lg text-forest-green hover:underline">Voir tous les programmes →</a>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6 items-stretch">
+            <article class="bg-surface-white rounded-md border border-earth-brown/20 p-6 flex flex-col gap-3">
+              <span class="font-mono text-label-sm text-earth-brown font-semibold">5.1</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-forest-green">MAP4CHANGE</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-anthracite">70 jeunes leaders (17–35 ans), 13 équipes dans 4 villes (Yaoundé, Bamenda, Buea, Douala). Lancement 1er août et clôture 12 sept. 2026 à Yaoundé.</p>
+            </article>
+            <article class="bg-surface-white rounded-md border border-earth-brown/20 p-6 flex flex-col gap-3">
+              <span class="font-mono text-label-sm text-earth-brown font-semibold">5.2</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-forest-green">AYSA Talk</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-anthracite">Compétition dart oratoire sur le développement durable : 60 candidats, 15 finalistes et 3 gagnants. Finale le 5 décembre 2026.</p>
+            </article>
+            <article class="bg-surface-white rounded-md border border-earth-brown/20 p-6 flex flex-col gap-3">
+              <span class="font-mono text-label-sm text-earth-brown font-semibold">5.3</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-forest-green">Sommet National de la Diplomatie</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-anthracite">Dialogue entre jeunesse, ambassades, banques et entreprises sur la diplomatie économique, territoriale et culturelle.</p>
+            </article>
+            <article class="bg-surface-white rounded-md border border-earth-brown/20 p-6 flex flex-col gap-3">
+              <span class="font-mono text-label-sm text-earth-brown font-semibold">5.4</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-forest-green">Conférences &amp; Formations</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-anthracite">Ateliers pratiques en business planning, entrepreneuriat, IA et gouvernance locale pour jeunes porteurs de projets.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. MOT DU CEO -->
+      <section class="bg-surface-white py-16">
+        <div class="max-w-[1200px] mx-auto px-6">
+          <div class="bg-surface-mint rounded-lg border border-forest-green/20 p-6 md:p-10 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+            <div class="col-span-full md:col-span-4 flex flex-col items-center gap-2">
+              <img src="ceo.jpeg" alt="Ibrahim Garba, Fondateur et CEO d'AYSA AFRICA" class="w-56 h-64 object-cover object-top rounded-md border-2 border-earth-brown/25 shadow-sm">
+            </div>
+            <div class="col-span-full md:col-span-8 flex flex-col gap-4">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-forest-green uppercase">06 · Mot du CEO</span>
+              <blockquote data-design-text-token="headline-md" class="font-headline text-headline-md text-forest-green text-pretty">
+                « La jeunesse africaine n'attend pas l'avenir : elle le conçoit aujourd&#39;hui par la donnée, la diplomatie et l&#39;action locale. »
+              </blockquote>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-earth-brown">Ibrahim Garba, Fondateur &amp; CEO</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. DERNIÈRES ACTUALITÉS + PROCHAIN ÉVÉNEMENT -->
+      <section class="bg-surface-cream py-16">
+        <div class="max-w-[1200px] mx-auto px-6 flex flex-col gap-10">
+          <!-- Prochain événement mis en avant -->
+          <div class="bg-forest-green text-on-forest-green rounded-lg p-6 md:p-8 flex flex-col md:flex-row md:items-center md:justify-between gap-6 md:gap-8">
+            <div class="flex flex-col gap-2">
+              <span data-design-text-token="label-sm" class="inline-flex items-center gap-1.5 self-start px-3 py-1 rounded-full bg-sun-gold text-on-sun-gold font-label text-label-sm">
+                07 · Evénement récent · 5 décembre 2026
+              </span>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-forest-green">Grande Finale d&#39;Aysa Talk 2026</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-forest-green/90">15 finalistes issus de 60 candidats prennent la parole sur le développement durable pour désigner 3 gagnants. </p>
+            </div>
+            <a routerLink="/programmes" fragment="aysa" class="shrink-0 inline-flex items-center gap-2 px-6 py-3 rounded-full bg-sun-gold text-on-sun-gold font-label text-label-lg hover:bg-sun-gold/90 transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Découvrir l'événement</span>
+            </a>
+          </div>
+
+          <div class="flex items-end justify-between">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-forest-green">Dernières actualités</h2>
+            <a routerLink="/actualites" data-design-text-token="label-lg" class="font-label text-label-lg text-forest-green hover:underline">Toutes les actualités →</a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-white rounded-md border border-earth-brown/15 overflow-hidden flex flex-col">
+              <img src="cloture.jpeg" alt="Lancement et clôture de Map4Change à Yaoundé" class="w-full h-44 object-cover">
+              <div class="p-6 flex flex-col gap-2 flex-1">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-earth-brown">7.1 · 1er août – 12 sept. 2026 · 4 villes</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-forest-green">Map4Change 2026 : 70 jeunes leaders diplômés</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-anthracite">Lancé à la FES Bastos (160+ participants), le programme a déployé 13 équipes à Yaoundé, Bamenda, Buea et Douala, avec remise de notes de politique le 12 septembre.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-white rounded-md border border-earth-brown/15 overflow-hidden flex flex-col">
+              <img src="demiFinale.jpeg" alt="Sélection des 15 finalistes Aysa Talk" class="w-full h-44 object-cover">
+              <div class="p-6 flex flex-col gap-2 flex-1">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-earth-brown">7.2 · Novembre 2026 · Yaoundé</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-forest-green">Aysa Talk : 15 finalistes sur 60 candidats</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-anthracite">Parmi 60 jeunes orateurs en lice, 15 finalistes ont été retenus pour la grande finale du 5 décembre qui couronnera 3 gagnants.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-white rounded-md border border-earth-brown/15 overflow-hidden flex flex-col">
+              <img src="equipe.jpg" alt="Préparation du Sommet national de la diplomatie" class="w-full h-44 object-cover">
+              <div class="p-6 flex flex-col gap-2 flex-1">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-earth-brown">7.3 · [DATE À CONFIRMER]</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-forest-green">Cap sur le Sommet national de la diplomatie</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-anthracite">Dialogue ouvert entre jeunesse, ambassades, banques et entreprises sur la diplomatie économique et culturelle.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. PARTENAIRES & INSTITUTIONS -->
+      <section class="bg-surface-white py-14">
+        <div class="max-w-[1200px] mx-auto px-6 flex flex-col gap-8">
+          <div class="text-center">
+            <span class="inline-block px-3 py-1 rounded-full bg-sun-gold text-on-sun-gold font-mono text-label-sm mb-2">08 · Partenaires</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-forest-green">Partenaires &amp; Institutions</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-earth-brown mt-1">Institutions et partenaires engagés aux côtés d&#39;AYSA AFRICA</p>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6">
+            <div class="h-20 rounded-DEFAULT border border-forest-green/25 bg-surface-cream flex items-center justify-center px-4 text-center">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-forest-green">1 · Mairie de Yaoundé VI</span>
+            </div>
+            <div class="h-20 rounded-DEFAULT border border-forest-green/25 bg-surface-cream flex items-center justify-center px-4 text-center">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-forest-green">2 · Banque mondiale</span>
+            </div>
+            <div class="h-20 rounded-DEFAULT border border-forest-green/25 bg-surface-cream flex items-center justify-center px-4 text-center">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-forest-green">3 · MINJEC</span>
+            </div>
+            <div class="h-20 rounded-DEFAULT border border-forest-green/25 bg-surface-cream flex items-center justify-center px-4 text-center">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-forest-green">4 · Friedrich-Ebert-Stiftung (FES)</span>
+            </div>
+            <div class="h-20 rounded-DEFAULT border border-dashed border-earth-brown/35 bg-surface-cream flex items-center justify-center px-4 text-center">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-earth-brown">5 · Partenaires locaux &amp; société civile</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. CTA DEVENIR PARTENAIRE -->
+      <section class="bg-surface-mint py-16">
+        <div class="max-w-[1200px] mx-auto px-6 flex flex-col md:flex-row md:items-center md:justify-between gap-6 md:gap-8">
+          <div class="max-w-2xl flex flex-col gap-3">
+            <span class="self-start px-3 py-1 rounded-full bg-sun-gold text-on-sun-gold font-mono text-label-sm">09 · Devenir partenaire</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-forest-green">Construisons ensemble l&#39;impact de demain</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-anthracite">Ambassades, collectivités, entreprises ou institutions : associez votre expertise aux programmes d&#39;AYSA AFRICA.</p>
+          </div>
+          <a routerLink="/contact" class="shrink-0 inline-flex items-center gap-2 px-8 py-4 rounded-full bg-sun-gold text-on-sun-gold font-label text-label-lg hover:bg-sun-gold/90 transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Devenir partenaire</span>
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">handshake</span>
+          </a>
+        </div>
+      </section>
+
+    </main>

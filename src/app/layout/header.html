@@ -1,0 +1,35 @@
+<header class="sticky top-0 z-50 bg-surface-white border-b border-earth-brown/15 shadow-sm">
+      <div class="max-w-[1200px] mx-auto px-4 sm:px-6 min-h-20 flex flex-wrap items-center justify-between py-2 gap-x-6 gap-y-2">
+        <a routerLink="/" class="flex items-center gap-3 shrink-0" aria-label="AYSA AFRICA Accueil" (click)="closeMenu()">
+          <img src="logo.jpg" alt="Logo AYSA AFRICA" class="h-14 w-auto object-contain">
+        </a>
+
+        <nav aria-label="Navigation principale" id="primary-navigation" (keydown.escape)="closeMenu()" [class.hidden]="!menuOpen()" [class.flex]="menuOpen()" class="hidden order-3 w-full flex-col border-t border-earth-brown/15 pt-2 md:order-none md:flex md:w-auto md:flex-row md:items-center md:gap-5 md:border-0 md:pt-0">
+          <a routerLink="/" routerLinkActive="text-forest-green bg-surface-mint md:bg-transparent underline decoration-sun-gold decoration-2 underline-offset-4 md:underline-offset-8" [routerLinkActiveOptions]="{exact: true}" (click)="closeMenu()" data-design-text-token="label-lg" class="w-full rounded px-3 py-2 font-label text-label-lg text-anthracite hover:bg-surface-mint md:w-auto md:px-0 md:py-1 md:hover:bg-transparent transition-colors duration-state-change">Accueil</a>
+          <a routerLink="/a-propos" routerLinkActive="text-forest-green bg-surface-mint md:bg-transparent underline decoration-sun-gold decoration-2 underline-offset-4 md:underline-offset-8" (click)="closeMenu()" data-design-text-token="label-lg" class="w-full rounded px-3 py-2 font-label text-label-lg text-anthracite hover:bg-surface-mint md:w-auto md:px-0 md:py-1 md:hover:bg-transparent transition-colors duration-state-change">À propos</a>
+          <a routerLink="/programmes" routerLinkActive="text-forest-green bg-surface-mint md:bg-transparent underline decoration-sun-gold decoration-2 underline-offset-4 md:underline-offset-8" (click)="closeMenu()" data-design-text-token="label-lg" class="w-full rounded px-3 py-2 font-label text-label-lg text-anthracite hover:bg-surface-mint md:w-auto md:px-0 md:py-1 md:hover:bg-transparent transition-colors duration-state-change">Programmes</a>
+          <a routerLink="/actualites" routerLinkActive="text-forest-green bg-surface-mint md:bg-transparent underline decoration-sun-gold decoration-2 underline-offset-4 md:underline-offset-8" (click)="closeMenu()" data-design-text-token="label-lg" class="w-full rounded px-3 py-2 font-label text-label-lg text-anthracite hover:bg-surface-mint md:w-auto md:px-0 md:py-1 md:hover:bg-transparent transition-colors duration-state-change">Actualités</a>
+          <a routerLink="/contact" routerLinkActive="text-forest-green bg-surface-mint md:bg-transparent underline decoration-sun-gold decoration-2 underline-offset-4 md:underline-offset-8" (click)="closeMenu()" data-design-text-token="label-lg" class="w-full rounded px-3 py-2 font-label text-label-lg text-anthracite hover:bg-surface-mint md:w-auto md:px-0 md:py-1 md:hover:bg-transparent transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="ml-auto flex items-center gap-3 shrink-0">
+          <div class="inline-flex items-center rounded-full border border-earth-brown/25 bg-surface-cream p-1" role="group" aria-label="Sélecteur de langue">
+            <button type="button" (click)="language.setLanguage('fr')" [attr.aria-pressed]="language.current() === 'fr'" [class.bg-forest-green]="language.current() === 'fr'" [class.text-on-forest-green]="language.current() === 'fr'" class="px-2.5 py-1 rounded-full font-label text-label-sm">FR</button>
+            <button type="button" (click)="language.setLanguage('en')" [attr.aria-pressed]="language.current() === 'en'" [class.bg-forest-green]="language.current() === 'en'" [class.text-on-forest-green]="language.current() === 'en'" class="px-2.5 py-1 rounded-full text-anthracite hover:text-forest-green font-label text-label-sm">EN</button>
+          </div>
+          <div class="hidden md:flex items-center gap-3">
+          <a href="https://www.linkedin.com/company/aysa-africa/" aria-label="LinkedIn AYSA AFRICA " title="LinkedIn " class="w-9 h-9 rounded-full border border-earth-brown/20 flex items-center justify-center text-forest-green hover:bg-surface-mint transition-colors duration-state-change">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+          </a>
+          <a href="https://www.facebook.com/aysaafrica" aria-label="Facebook AYSA AFRICA " title="Facebook " class="w-9 h-9 rounded-full border border-earth-brown/20 flex items-center justify-center text-forest-green hover:bg-surface-mint transition-colors duration-state-change">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02z"></path></svg>
+          </a>
+          </div>
+          <button type="button" (click)="toggleMenu()" [attr.aria-expanded]="menuOpen()" aria-controls="primary-navigation" [attr.aria-label]="menuOpen() ? (language.current() === 'fr' ? 'Fermer le menu de navigation' : 'Close navigation menu') : (language.current() === 'fr' ? 'Ouvrir le menu de navigation' : 'Open navigation menu')" class="md:hidden w-10 h-10 rounded-full border border-earth-brown/25 flex items-center justify-center text-forest-green hover:bg-surface-mint transition-colors duration-state-change">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path [attr.d]="menuOpen() ? 'M6 6l12 12M18 6 6 18' : 'M4 6h16M4 12h16M4 18h16'"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
